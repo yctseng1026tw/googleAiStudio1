@@ -1,0 +1,8 @@
+
+{
+  "name": "聞啼鳥 - AI 鳥鳴辨識",
+  "description": "這是一款能夠辨識大自然鳥鳴聲的行動應用程式。透過 AI 技術，幫助使用者探索周遭的鳥類世界。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
